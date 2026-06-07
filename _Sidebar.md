@@ -1,18 +1,18 @@
 ### Início
 
 - [[Home]]
-- [Instalação](./instalacao.md)
-- [Contribuição](./contribuicao.md)
+- [Instalação](instalacao)
+- [Contribuição](contribuicao)
 
 ### React
 
-- [Índice](./react/index.md)
-- [Motivação](./react/motivacao.md)
-- [Conceitos Básicos](./react/conceitos.md)
-- [Hooks](./react/hooks.md)
+- [Índice](react-index)
+- [Motivação](react-motivacao)
+- [Conceitos Básicos](react-conceitos)
+- [Hooks](react-hooks)
 
 ### NextJS
 
-- [Índice](./react/next/index.md)
-- [Motivação](./react/next/motivacao.md)
-- [Conceitos Básicos](./react/next/conceitos.md)
+- [Índice](next-index)
+- [Motivação](next-motivacao)
+- [Conceitos Básicos](next-conceitos)

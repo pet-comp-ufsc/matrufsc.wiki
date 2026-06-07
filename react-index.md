@@ -6,6 +6,6 @@ Esta secção da documentação detalha os fundamentos das tecnologias que utili
 
 ### Indice
 
-1. [Motivação](./motivacao.md)
-2. [Conceitos](./conceitos.md)
-3. [Hooks](./hooks.md)
+1. [Motivação](react-motivacao)
+2. [Conceitos](react-conceitos)
+3. [Hooks](react-hooks)

@@ -6,5 +6,5 @@ O NextJS é um framework montado em cima do React, permitindo que tenhamos um pr
 
 ### Indice
 
-1. [Motivação](./motivacao.md)
-2. [Conceitos](./conceitos.md)
+1. [Motivação](next-motivacao)
+2. [Conceitos](next-conceitos)
